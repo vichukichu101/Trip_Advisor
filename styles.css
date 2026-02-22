@@ -730,3 +730,50 @@ h1 + p{
     }
 
 }
+
+@media screen and (max-width:768px){
+
+    .Content{
+        left:20px;
+        max-width:90%;
+    }
+
+    .Content p:first-child{
+        font-size:24px;
+        margin-bottom:10px;
+    }
+
+    .Content p:nth-child(2){
+        font-size:16px;
+        margin-bottom:15px;
+    }
+
+    .Book button{
+        padding:10px 20px;
+        font-size:14px;
+    }
+
+}
+
+@media screen and (max-width:480px){
+
+    .Content{
+        left:15px;
+        max-width:95%;
+    }
+
+    .Content p:first-child{
+        font-size:18px;
+        line-height:1.3;
+    }
+
+    .Content p:nth-child(2){
+        font-size:14px;
+    }
+
+    .Book button{
+        padding:8px 18px;
+        font-size:13px;
+    }
+
+}
