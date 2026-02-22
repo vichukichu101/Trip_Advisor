@@ -1,0 +1,732 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+
+.Navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 40px;
+    border-bottom:1px solid #e5e5e5;
+    position: sticky;
+    top:0px;
+    z-index: 10;
+    background-color: white;
+}
+
+
+.dropdown{
+    display:none;
+    font-size:22px;
+    cursor:pointer;
+}
+
+
+.navbar_s1 img{
+    width:180px;
+}
+
+
+.navbar_s2{
+    display:flex;
+    gap:30px;
+    font-size:16px;
+    font-weight:500;
+}
+
+.navbar_s2 p{
+    cursor:pointer;
+}
+
+.navbar_s2 p:hover{
+    color:#00aa6c;
+}
+
+
+.navbar_s3{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+
+.language{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:8px 14px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.language:hover{
+    background-color:#dddddd;
+}
+
+/* SIGN IN BUTTON */
+.Signin{
+    padding:10px 18px;
+    border-radius:25px;
+    border:none;
+    background-color:black;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.Signin:hover{
+    opacity:0.8;
+}
+
+.where{
+    text-align: center;
+    padding: 10px;
+    font-size: 80px;
+    font-weight: 1000;
+}
+
+
+.options{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    margin-top:40px;
+    font-family:"Poppins", sans-serif;
+}
+
+
+.options div{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:16px;
+    font-weight:500;
+    cursor:pointer;
+    position:relative;
+}
+
+
+.options div::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background-color:black;
+    transition:0.3s ease;
+}
+
+.options div:hover::after{
+    width:100%;
+}
+
+
+.Searchbar{
+    width:55%;
+    margin:30px auto;   
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 18px;
+    border-radius:40px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+    background-color:white;
+}
+
+
+.Searchbar input{
+    flex:1;
+    border:none;
+    outline:none;
+    font-size:16px;
+}
+
+
+.Search{
+    background-color:#00aa6c;
+    color:white;
+    border:none;
+    padding:10px 22px;
+    border-radius:25px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.Search:hover{
+    transform:scale(1.05);
+}
+
+
+.displayer{
+    width:85%;
+    margin:60px auto;
+    height:420px;
+    position:relative;
+    border-radius:20px;
+    overflow:hidden;
+    font-family:"Poppins", sans-serif;
+}
+
+
+.images{
+    position:absolute;
+    width:100%;
+    height:100%;
+}
+
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    animation: slider 16s infinite;
+}
+
+
+.slide:nth-child(1){ animation-delay:0s; }
+.slide:nth-child(2){ animation-delay:4s; }
+.slide:nth-child(3){ animation-delay:8s; }
+.slide:nth-child(4){ animation-delay:12s; }
+
+
+@keyframes slider{
+    0%{opacity:0;}
+    5%{opacity:1;}
+    25%{opacity:1;}
+    30%{opacity:0;}
+    100%{opacity:0;}
+}
+
+
+.displayer::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to right,
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.2)
+    );
+}
+
+
+.Content{
+    position:absolute;
+    top:50%;
+    left:60px;
+    transform:translateY(-50%);
+    color:white;
+    z-index:2;
+    max-width:450px;
+}
+
+
+.Content p:first-child{
+    font-size:34px;
+    font-weight:600;
+    line-height:1.2;
+    margin-bottom:12px;
+}
+
+.Content p:nth-child(2){
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+
+.Book button{
+    background:#00aa6c;
+    border:none;
+    padding:12px 26px;
+    border-radius:30px;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    z-index: 2;
+}
+
+.Book button:hover{
+    transform:scale(1.07);
+}
+
+
+h1{
+    text-align:center;
+    margin-top:40px;
+}
+
+h1 + p{
+    text-align:center;
+    color:gray;
+    margin-bottom:20px;
+}
+
+.intrest{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    width:100%;
+    padding:20px 0;
+    justify-content: center;
+}
+
+.intrest::-webkit-scrollbar{
+    display:none;
+}
+
+.intrest_images{
+    min-width:300px;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    cursor:pointer;
+}
+
+.intrest_images img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    display:block;
+}
+
+.intrest_images p{
+    position:absolute;
+    bottom:10px;
+    left:10px;
+    color:white;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.intrest_images:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+.Foundation{
+    width:85%;
+    margin:70px auto;
+    display:flex;
+    align-items:center;
+    gap:30px;
+    background:#f5f7f6;
+    border-radius:20px;
+    overflow:hidden;
+    padding:25px;
+    font-family:"Poppins", sans-serif;
+}
+
+.Caption{
+    flex:1;
+}
+
+.Caption img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.found_log{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:10px;
+}
+
+.found_log img{
+    width:38px;
+}
+
+.found_log p{
+    font-weight:600;
+    font-size:18px;
+}
+
+.Foundation h2{
+    font-size:28px;
+    margin:10px 0;
+}
+
+.donation{
+    color:#555;
+    line-height:1.6;
+    margin-bottom:20px;
+    max-width:500px;
+}
+
+.Foundation button{
+    background:#00aa6c;
+    border:none;
+    color:white;
+    padding:12px 28px;
+    border-radius:30px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.Foundation button:hover{
+    transform:scale(1.06);
+    box-shadow:0 6px 18px rgba(0,0,0,0.2);
+}
+
+.places_heading{
+    text-align:center;
+    margin:60px 0 30px;
+    font-size:32px;
+    font-family:"Poppins", sans-serif;
+}
+
+.places{
+    width:85%;
+    margin:auto;
+    display:flex;
+    gap:25px;
+    overflow-x:auto;
+    padding-bottom:20px;
+    scroll-snap-type: x mandatory;
+}
+
+.places::-webkit-scrollbar{
+    display:none;
+}
+
+.place_card{
+    min-width:260px;
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.12);
+    cursor:pointer;
+    transition:0.3s;
+    scroll-snap-align: start;
+    position:relative;
+}
+
+.place_card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.place_card h3{
+    font-size:18px;
+    margin:12px;
+}
+
+.location{
+    color:gray;
+    margin:0 12px 6px;
+}
+
+.price{
+    color:#00aa6c;
+    font-weight:600;
+    margin:0 12px 15px;
+}
+
+.place_card:hover{
+    transform:translateY(-8px);
+}
+
+@media screen and (max-width:768px){
+    .place_card{
+        min-width:200px;
+    }
+    .place_card img{
+        height:160px;
+    }
+}
+
+.footer{
+    background:#f5f5f5;
+    padding:50px 5%;
+    font-family:"Poppins", sans-serif;
+    color:#002b36;
+}
+
+.footer_links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    margin-bottom:40px;
+}
+
+.footer_column{
+    flex:1 1 200px;
+}
+
+.footer_column h4{
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.footer_column p, .footer_column a{
+    font-size:14px;
+    margin-bottom:8px;
+    color:#002b36;
+    cursor:pointer;
+}
+
+.footer_column a:hover{
+    text-decoration:underline;
+}
+
+.footer_bottom{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    align-items:flex-start;
+    border-top:1px solid #dcdcdc;
+    padding-top:20px;
+}
+
+.footer_left img{
+    width:30px;
+    vertical-align:middle;
+    margin-right:8px;
+}
+
+.footer_left p{
+    font-size:13px;
+    margin:8px 0;
+}
+
+.footer_links_small{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    font-size:12px;
+}
+
+.footer_right{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.footer_right select{
+    padding:6px 12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    background:white;
+    font-size:13px;
+}
+
+.social_icons{
+    display:flex;
+    gap:12px;
+    font-size:18px;
+    margin-top:8px;
+    color:#002b36;
+}
+
+.social_icons i:hover{
+    color:#00aa6c;
+    cursor:pointer;
+}
+
+@media screen and (max-width:900px){
+    .footer_links{
+        flex-direction:column;
+    }
+    .footer_bottom{
+        flex-direction:column;
+        gap:20px;
+    }
+}
+
+@media screen and (max-width: 1024px){
+
+    .Navbar{
+        padding:12px 20px;
+    }
+
+    .navbar_s2{
+        gap:15px;
+        font-size:14px;
+    }
+
+    .where{
+        font-size:60px;
+    }
+
+    .options{
+        gap:20px;
+        flex-wrap:wrap;
+    }
+
+    .Searchbar{
+        width:75%;
+    }
+
+    .displayer{
+        width:95%;
+        height:350px;
+    }
+
+    .Content{
+        max-width:300px;
+        left:30px;
+    }
+
+    .Foundation{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .Caption img{
+        height:250px;
+    }
+
+    .Foundation h2{
+        font-size:24px;
+    }
+
+    .donation{
+        max-width:100%;
+    }
+
+    .places_heading{
+        font-size:28px;
+    }
+
+    .places{
+        width:95%;
+    }
+
+    .place_card{
+        min-width:220px;
+    }
+
+}
+
+@media screen and (max-width: 768px){
+
+    .Navbar{
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .navbar_s2{
+        display:none;
+    }
+
+
+    .dropdown{
+        display:block;
+    }
+
+    .where{
+        font-size:48px;
+    }
+
+    .options{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .Searchbar{
+        width:90%;
+    }
+
+    .displayer{
+        height:250px;
+    }
+
+    .Content{
+        max-width:90%;
+        left:15px;
+    }
+
+    .Foundation{
+        width:90%;
+        padding:20px;
+        gap:20px;
+    }
+
+    .Caption img{
+        height:200px;
+    }
+
+    .Foundation h2{
+        font-size:20px;
+    }
+
+    .donation{
+        font-size:14px;
+    }
+
+    .places{
+        width:100%;
+        gap:15px;
+    }
+
+    .place_card{
+        min-width:180px;
+    }
+
+}
+
+@media screen and (max-width: 480px){
+
+    .where{
+        font-size:36px;
+    }
+
+    .Searchbar input{
+        font-size:14px;
+    }
+
+    .options div{
+        font-size:14px;
+    }
+
+    .places_heading{
+        font-size:24px;
+    }
+
+    .intrest_images{
+        min-width:200px;
+    }
+
+    .Foundation button,
+    .Book button{
+        padding:10px 20px;
+        font-size:14px;
+    }
+
+    .footer_links{
+        gap:20px;
+    }
+
+    .footer_column h4{
+        font-size:14px;
+    }
+
+    .footer_column p,
+    .footer_column a{
+        font-size:12px;
+    }
+
+    .footer_right select{
+        font-size:12px;
+    }
+
+}
